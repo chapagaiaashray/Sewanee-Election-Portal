@@ -1,0 +1,11 @@
+# Credentials & Secrets
+pyid.py
+.env
+.DS_Store
+
+# Heavy Dependencies
+node_modules/
+dist/
+venv/
+__pycache__/
+*.log
