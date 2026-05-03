@@ -1,3 +1,5 @@
+// Navbar.jsx - Global Navigation Bar for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Global Navigation Bar
  * Author: Aashray Chapagai

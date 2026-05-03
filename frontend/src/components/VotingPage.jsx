@@ -1,3 +1,5 @@
+// VotingPage.jsx - Dynamic Voting Interface for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Dynamic Voting Interface
  * Author: Aashray Chapagai

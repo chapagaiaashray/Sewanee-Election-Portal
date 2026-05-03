@@ -1,3 +1,5 @@
+// Register.jsx - Voter Registration & Authentication Component for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Voter Registration & Authentication
  * Author: Aashray Chapagai

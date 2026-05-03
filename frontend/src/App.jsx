@@ -1,3 +1,5 @@
+// App.jsx - Main Application Component for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Main Entry & Routing
  * Author: Aashray Chapagai

@@ -50,6 +50,16 @@ If you wish to run this application locally without the Ngrok tunnel:
 
 ---
 
+## Deployment Pipeline & Network Routing (Ngrok)
+Due to institutional security protocols, the university's Linux server blocks inbound external HTTP requests, preventing the frontend web server from communicating directly with the backend API. To bypass this, I engineered a custom deployment pipeline:
+
+* **Reverse-Proxy Tunneling:** I utilize an **Ngrok** tunnel to securely expose the local Flask server port (5000) on University Lab Computer to the public internet, creating a bridge through the firewall.
+* **Build-Time Injection:** The secure Ngrok URL is injected into the React frontend during the Vite build process via environment variables (`VITE_API_URL`).
+* **Static Deployment:** The compiled frontend files (`dist`) are deployed to Warren via SFTP, pre-wired to communicate with the active tunnel.
+* **System Constraints:** The live database connection is dependent on the Ngrok process remaining actively running on the host Linux machine. If the live operational link above renders the UI but fails to load data, it indicates the proxy tunnel has been spun down for the day.
+
+---
+
 ## Key Features
 * **The Results Vault:** A dynamic dashboard that automatically aggregates totals and identifies winners only after polls are closed.
 * **Eligibility Enforcement:** Real-time checking of student class-year and gowned status against position requirements.

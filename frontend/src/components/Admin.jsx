@@ -1,3 +1,5 @@
+// Admin.jsx - Administrative Dashboard for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Administrative Command Center
  * Author: Aashray Chapagai

@@ -1,3 +1,5 @@
+// Winners.jsx - Election Results & Winners Display for Sewanee Election Portal
+
 /**
  * Sewanee Election Portal - Official Winners & Results
  * Author: Aashray Chapagai
